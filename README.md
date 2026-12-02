@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/ishanmittal60/leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/ishanmittal60/leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/ishanmittal60/leetcode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0626-exchange-seats](https://github.com/ishanmittal60/leetcode/tree/master/0626-exchange-seats) |
