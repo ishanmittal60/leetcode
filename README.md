@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0608-tree-node](https://github.com/ishanmittal60/leetcode/tree/master/0608-tree-node) |
 | [0626-exchange-seats](https://github.com/ishanmittal60/leetcode/tree/master/0626-exchange-seats) |
 | [1045-customers-who-bought-all-products](https://github.com/ishanmittal60/leetcode/tree/master/1045-customers-who-bought-all-products) |
+| [1158-market-analysis-i](https://github.com/ishanmittal60/leetcode/tree/master/1158-market-analysis-i) |
 | [1321-restaurant-growth](https://github.com/ishanmittal60/leetcode/tree/master/1321-restaurant-growth) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/ishanmittal60/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/ishanmittal60/leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
