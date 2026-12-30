@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ishanmittal60/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/ishanmittal60/leetcode/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/ishanmittal60/leetcode/tree/master/0337-house-robber-iii) |
+| [0338-counting-bits](https://github.com/ishanmittal60/leetcode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/ishanmittal60/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ishanmittal60/leetcode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/ishanmittal60/leetcode/tree/master/0542-01-matrix) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/ishanmittal60/leetcode/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/ishanmittal60/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/ishanmittal60/leetcode/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
 | ------- |
